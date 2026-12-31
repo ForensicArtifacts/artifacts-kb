@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "artifactsrc"
-version = "20261213"
+version = "20261231"
 description = "Digital Forensics Artifact knowledge base"
 maintainers = [
     { name = "Joachim Metz", email = "joachim.metz@gmail.com" },
@@ -56,8 +56,13 @@ dependencies = [
     "libvslvm-python >= 20160109",
     "libwrc-python >= 20220104",
     "pytsk3 >= 20210419",
+]
+
+[project.optional-dependencies]
+all = [
     "xattr >= 0.7.2 ; platform_system != \"Windows\"",
 ]
+xattr = ["xattr >= 0.7.2 ; platform_system != \"Windows\""]
 
 [project.urls]
 Documentation = "https://artifactsrc.readthedocs.io/en/latest"
