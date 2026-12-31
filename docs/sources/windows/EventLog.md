@@ -57,4 +57,4 @@ Windows Vista and later uses the Windows XML Event Log (EVTX) format.
 * [Windows XML Event Log (EVTX) format](https://github.com/libyal/libevtx/blob/main/documentation/Windows%20XML%20Event%20Log%20(EVTX).asciidoc)
 * [EventLog keys](https://winreg-kb.readthedocs.io/en/latest/sources/EventLog-keys.html)
 * [Sysinternals Sysmon unleashed](https://learn.microsoft.com/en-us/archive/blogs/motiba/sysinternals-sysmon-unleashed)
-* [Export corrupts Windows Event Log files](https://blog.fox-it.com/2019/06/04/export-corrupts-windows-event-log-files/)
+* [Export corrupts Windows Event Log files](https://www.fox-it.com/nl/research/export-corrupts-windows-event-log-files/)
